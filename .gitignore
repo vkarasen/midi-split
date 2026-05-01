@@ -1,0 +1,5 @@
+result
+.envrc
+.direnv
+src/midi_split/__pycache__/
+
